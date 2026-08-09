@@ -1,0 +1,71 @@
+/* Function: m_deleteFrame   @   00050a6c */
+/* Signature: undefined __thiscall m_deleteFrame(ExynosCameraFrameManager * this, ExynosCameraFrame * param_1) */
+
+/* android::ExynosCameraFrameManager::m_deleteFrame(android::ExynosCameraFrame*) */
+
+void __thiscall
+android::ExynosCameraFrameManager::m_deleteFrame
+          (ExynosCameraFrameManager *this,ExynosCameraFrame *param_1)
+
+{
+  ExynosCameraFrameManager EVar1;
+  ExynosCameraFrameManager *pEVar2;
+  ExynosCameraFrameManager *pEVar3;
+  int iVar4;
+  ExynosCameraFrameManager *pEVar5;
+  ExynosCameraFrameManager *pEVar6;
+  int *local_1c;
+  int local_18;
+  
+  local_18 = **(int **)(DAT_00050b64 + 0x50a7e);
+  local_1c = (int *)0x0;
+  pthread_mutex_lock((pthread_mutex_t *)(this + 0x130));
+  EVar1 = this[300];
+  pthread_mutex_unlock((pthread_mutex_t *)(this + 0x130));
+  if (EVar1 == (ExynosCameraFrameManager)0x0) {
+    __android_log_print(6,DAT_00050b78 + 0x50b2e,DAT_00050b7c + 0x50b30,*(undefined4 *)(this + 4),
+                        this + 8,"m_deleteFrame",0x396);
+    goto LAB_00050b38;
+  }
+  pthread_mutex_lock((pthread_mutex_t *)(this + 0x13c));
+  pEVar3 = this + 0x120;
+  pEVar2 = *(ExynosCameraFrameManager **)(this + 0x120);
+  pEVar6 = pEVar3;
+  if (*(ExynosCameraFrameManager **)(this + 0x120) == (ExynosCameraFrameManager *)0x0) {
+LAB_00050ad0:
+    pEVar6 = pEVar3;
+  }
+  else {
+    do {
+      while (pEVar5 = pEVar2, *(uint *)(pEVar5 + 0x10) < 2) {
+        pEVar2 = *(ExynosCameraFrameManager **)(pEVar5 + 4);
+        if (*(ExynosCameraFrameManager **)(pEVar5 + 4) == (ExynosCameraFrameManager *)0x0)
+        goto LAB_00050ac6;
+      }
+      pEVar2 = *(ExynosCameraFrameManager **)pEVar5;
+      pEVar6 = pEVar5;
+    } while (*(ExynosCameraFrameManager **)pEVar5 != (ExynosCameraFrameManager *)0x0);
+LAB_00050ac6:
+    if ((pEVar6 == pEVar3) || (2 < *(uint *)(pEVar6 + 0x10))) goto LAB_00050ad0;
+  }
+  pthread_mutex_unlock((pthread_mutex_t *)(this + 0x13c));
+  sp<android::FrameWorker>::operator=((sp<android::FrameWorker> *)&local_1c,(sp *)(pEVar6 + 0x14));
+  if ((*(int *)(this + 0x128) - 1U < 2) &&
+     (iVar4 = m_removeFrame(this,param_1,(map *)(this + 0x108),*(Mutex **)(this + 0x114)),
+     iVar4 != 0)) {
+    (**(code **)(*local_1c + 0x14))(local_1c,param_1,0);
+    m_dumpFrameMargin(this);
+  }
+LAB_00050b38:
+  if (local_1c != (int *)0x0) {
+    android::RefBase::decStrong((void *)((int)local_1c + *(int *)(*local_1c + -0xc)));
+  }
+  iVar4 = **(int **)(DAT_00050b80 + 0x50b52) - local_18;
+  if (iVar4 == 0) {
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  __stack_chk_fail(iVar4);
+}
+
+

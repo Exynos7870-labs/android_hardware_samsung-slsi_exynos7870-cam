@@ -1,0 +1,241 @@
+/* Function: ExynosCamera3SensorS5K3L6Base   @   0005ae60 */
+/* Signature: undefined __thiscall ExynosCamera3SensorS5K3L6Base(ExynosCamera3SensorS5K3L6Base * this) */
+
+/* android::ExynosCamera3SensorS5K3L6Base::ExynosCamera3SensorS5K3L6Base() */
+
+void __thiscall
+android::ExynosCamera3SensorS5K3L6Base::ExynosCamera3SensorS5K3L6Base
+          (ExynosCamera3SensorS5K3L6Base *this)
+
+{
+  undefined8 uVar1;
+  undefined8 uVar2;
+  undefined8 uVar3;
+  undefined8 uVar4;
+  ulonglong uVar5;
+  undefined8 uVar6;
+  undefined8 uVar7;
+  undefined8 uVar8;
+  undefined8 uVar9;
+  undefined8 uVar10;
+  undefined8 uVar11;
+  int iVar12;
+  int iVar13;
+  int iVar14;
+  undefined4 uVar15;
+  uint uVar16;
+  int iVar17;
+  int iVar18;
+  ulonglong in_d26;
+  ulonglong in_d27;
+  
+  iVar13 = ExynosCamera3SensorInfoBase::ExynosCamera3SensorInfoBase
+                     ((ExynosCamera3SensorInfoBase *)this);
+  uVar6 = DAT_0005b2e8;
+  uVar4 = DAT_0005b2e0;
+  uVar3 = DAT_0005b2b8;
+  uVar2 = DAT_0005b2b0;
+  uVar1 = DAT_0005b2a8;
+  *(undefined8 *)(iVar13 + 0x2c) = DAT_0005b2a0;
+  *(undefined8 *)(iVar13 + 0x34) = uVar1;
+  *(undefined8 *)(iVar13 + 0x1c) = uVar4;
+  *(undefined8 *)(iVar13 + 0x24) = uVar6;
+  *(undefined4 *)(iVar13 + 0x3c) = 0x10;
+  *(undefined4 *)(iVar13 + 0x40) = 10;
+  *(undefined4 *)(iVar13 + 0xa4) = 1;
+  *(undefined4 *)(iVar13 + 0xa8) = 0x1e;
+  uVar4 = DAT_0005b2c8;
+  uVar1 = DAT_0005b2c0;
+  *(undefined8 *)(iVar13 + 0x54) = uVar2;
+  *(undefined8 *)(iVar13 + 0x5c) = uVar3;
+  *(undefined4 *)(iVar13 + 100) = 0x172;
+  *(undefined4 *)(iVar13 + 0x68) = 100;
+  uVar2 = DAT_0005b2d8;
+  uVar5 = DAT_0005b2d0;
+  *(ulonglong *)(iVar13 + 0x94) = DAT_0005b2d0;
+  *(undefined8 *)(iVar13 + 0x9c) = uVar2;
+  *(undefined8 *)(iVar13 + 0x6c) = uVar1;
+  *(undefined8 *)(iVar13 + 0x74) = uVar4;
+  *(undefined4 *)(iVar13 + 0x7c) = 0x42433333;
+  *(undefined4 *)(iVar13 + 0x80) = 0x4269999a;
+  *(undefined4 *)(iVar13 + 0x84) = 0x42433333;
+  *(undefined4 *)(iVar13 + 0x478) = 7;
+  *(undefined4 *)(iVar13 + 0x90) = 0x421d999a;
+  if (*(char *)(iVar13 + 0x3a9) == '\0') {
+    iVar14 = DAT_0005b358 + 0x5af20;
+    *(int *)(iVar13 + 0x4c4) = iVar14;
+    *(int *)(iVar13 + 0x4bc) = iVar14;
+  }
+  else {
+    *(int *)(iVar13 + 0x4b0) = DAT_0005b350 + 0x5af0a;
+    *(int *)(iVar13 + 0x4b4) = DAT_0005b354 + 0x5af14;
+  }
+  iVar12 = DAT_0005b360;
+  uVar11 = DAT_0005b338;
+  uVar10 = DAT_0005b330;
+  uVar9 = DAT_0005b328;
+  uVar8 = DAT_0005b320;
+  uVar4 = DAT_0005b308;
+  uVar3 = DAT_0005b300;
+  uVar2 = DAT_0005b2f8;
+  uVar1 = DAT_0005b2f0;
+  *(undefined1 *)(iVar13 + 0x4dc) = 1;
+  *(undefined4 *)(iVar13 + 0x47c) = 7;
+  *(undefined4 *)(iVar13 + 0x480) = 7;
+  *(undefined4 *)(iVar13 + 0x3ac) = 0xf;
+  *(undefined4 *)(iVar13 + 0x3b4) = 0xf;
+  *(undefined4 *)(iVar13 + 0x3c4) = 6;
+  *(undefined4 *)(iVar13 + 0x3cc) = 9;
+  *(undefined4 *)(iVar13 + 0x3d4) = 5;
+  *(undefined4 *)(iVar13 + 0x3d8) = 0xb;
+  iVar14 = DAT_0005b35c;
+  *(undefined4 *)(iVar13 + 0x3e0) = 0;
+  *(undefined4 *)(iVar13 + 1000) = 1;
+  *(undefined4 *)(iVar13 + 0x3ec) = 8;
+  uVar7 = DAT_0005b318;
+  uVar6 = DAT_0005b310;
+  uVar16 = DAT_0005b364 + 0x5afb2;
+  iVar17 = DAT_0005b368 + 0x5afc6;
+  *(undefined4 *)(iVar13 + 0x3f4) = 4;
+  iVar18 = DAT_0005b36c;
+  *(undefined4 *)(iVar13 + 0x3fc) = 2;
+  *(int *)(iVar13 + 0x4a4) = iVar18 + 0x5afd6;
+  *(int *)(iVar13 + 0x4a8) = DAT_0005b370 + 0x5afe2;
+  *(int *)(iVar13 + 0x4ac) = DAT_0005b374 + 0x5afea;
+  iVar18 = DAT_0005b378 + 0x5aff2;
+  *(int *)(iVar13 + 0x400) = iVar18;
+  *(int *)(iVar13 + 0x408) = iVar18;
+  iVar18 = DAT_0005b37c;
+  *(undefined1 *)(iVar13 + 0x380) = 0;
+  *(undefined1 *)(iVar13 + 0x195) = 1;
+  *(int *)(iVar13 + 0x420) = iVar18 + 0x5b002;
+  *(int *)(iVar13 + 0x418) = DAT_0005b380 + 0x5b00e;
+  *(int *)(iVar13 + 0x42c) = DAT_0005b384 + 0x5b016;
+  *(int *)(iVar13 + 0x430) = DAT_0005b388 + 0x5b01e;
+  *(int *)(iVar13 + 0x438) = DAT_0005b38c + 0x5b026;
+  *(int *)(iVar13 + 0x428) = DAT_0005b390 + 0x5b02e;
+  *(int *)(iVar13 + 0x440) = DAT_0005b394 + 0x5b036;
+  *(int *)(iVar13 + 0x448) = DAT_0005b398 + 0x5b03e;
+  *(int *)(iVar13 + 0x450) = DAT_0005b39c + 0x5b046;
+  *(int *)(iVar13 + 0x1d0) = DAT_0005b3a0 + 0x5b04e;
+  *(int *)(iVar13 + 0x1d4) = DAT_0005b3a4 + 0x5b056;
+  *(int *)(iVar13 + 0x1d8) = DAT_0005b3a8 + 0x5b05e;
+  *(int *)(iVar13 + 0x1dc) = DAT_0005b3ac + 0x5b066;
+  *(undefined8 *)(iVar13 + 0x1e0) = uVar10;
+  *(undefined8 *)(iVar13 + 0x1e8) = uVar11;
+  *(int *)(iVar13 + 0xd4) = DAT_0005b3b0 + 0x5b076;
+  *(undefined4 *)(iVar13 + 0xd8) = 1;
+  *(int *)(iVar13 + 0xdc) = DAT_0005b3b4 + 0x5b07e;
+  *(undefined2 *)(iVar13 + 0x11c) = 0x101;
+  *(undefined1 *)(iVar13 + 0x150) = 1;
+  *(undefined4 *)(iVar13 + 0xe8) = 0x14;
+  *(undefined4 *)(iVar13 + 0xe4) = 0xffffffec;
+  *(int *)(iVar13 + 0x110) = DAT_0005b3b8 + 0x5b0a0;
+  *(undefined4 *)(iVar13 + 0xec) = 0x3dcccccd;
+  *(int *)(iVar13 + 0x118) = DAT_0005b3bc + 0x5b0b4;
+  *(undefined8 *)(iVar13 + 300) = uVar1;
+  *(undefined8 *)(iVar13 + 0x134) = uVar2;
+  *(undefined4 *)(iVar13 + 0x114) = 3;
+  *(undefined4 *)(iVar13 + 0x10c) = 1;
+  *(undefined4 *)(iVar13 + 0x104) = 1;
+  *(undefined4 *)(iVar13 + 0x108) = 1;
+  *(undefined4 *)(iVar13 + 0x120) = 2;
+  *(undefined4 *)(iVar13 + 0x13c) = 6;
+  *(int *)(iVar13 + 0x148) = DAT_0005b3c0 + 0x5b0da;
+  *(undefined4 *)(iVar13 + 0x14c) = 3;
+  *(int *)(iVar13 + 0xe0) = DAT_0005b3c4 + 0x5b0e2;
+  iVar18 = DAT_0005b3c8;
+  *(undefined4 *)(iVar13 + 0x124) = 4;
+  *(int *)(iVar13 + 0x164) = iVar18 + 0x5b0ee;
+  *(undefined4 *)(iVar13 + 0x168) = 3;
+  *(int *)(iVar13 + 0x324) = DAT_0005b3cc + 0x5b102;
+  *(undefined4 *)(iVar13 + 0x328) = 2;
+  *(int *)(iVar13 + 0x32c) = DAT_0005b3d0 + 0x5b10a;
+  *(undefined4 *)(iVar13 + 0x330) = 3;
+  *(undefined8 *)(iVar13 + 0x16c) = uVar8;
+  *(undefined8 *)(iVar13 + 0x174) = uVar9;
+  *(undefined4 *)(iVar13 + 0x17c) = 0x1c;
+  *(ulonglong *)(iVar13 + 0xf4) =
+       in_d26 & 0xffff0000ffff0000 | (ulonglong)(iVar12 + 0x5af5c) & 0xffff;
+  *(ulonglong *)(iVar13 + 0xfc) = in_d27 & 0xffff0000ffff0000 | (ulonglong)uVar16 & 0xffff;
+  *(undefined1 *)(iVar13 + 0x194) = 2;
+  *(undefined4 *)(iVar13 + 0x18c) = 1;
+  *(undefined4 *)(iVar13 + 0x128) = 5;
+  *(int *)(iVar13 + 0xf0) = DAT_0005b3e0 + 0x5b14a;
+  *(undefined4 *)(iVar13 + 0x188) = 0x41200000;
+  *(undefined4 *)(iVar13 + 0x184) = 0x3e957207;
+  *(undefined4 *)(iVar13 + 400) = 1;
+  *(undefined4 *)(iVar13 + 0x1a8) = 0xc0a00000;
+  *(undefined8 *)(iVar13 + 0x198) = uVar3;
+  *(undefined8 *)(iVar13 + 0x1a0) = uVar4;
+  iVar12 = DAT_0005b3e4;
+  *(undefined4 *)(iVar13 + 0x1ac) = 1;
+  uVar2 = DAT_0005b348;
+  uVar1 = DAT_0005b340;
+  *(int *)(iVar13 + 0x180) = iVar12 + 0x5b182;
+  *(int *)(iVar13 + 0x1b0) = DAT_0005b3e8 + 0x5b192;
+  *(undefined4 *)(iVar13 + 0x1b4) = 3;
+  *(undefined4 *)(iVar13 + 0x1c0) = 1;
+  *(undefined4 *)(iVar13 + 0x1b8) = 1;
+  *(undefined4 *)(iVar13 + 0x1bc) = 3;
+  *(undefined1 *)(iVar13 + 0x1c8) = 7;
+  *(undefined1 *)(iVar13 + 0x1f0) = 1;
+  *(undefined1 *)(iVar13 + 0x1f1) = 0;
+  *(undefined1 *)(iVar13 + 0x280) = 1;
+  *(undefined1 *)(iVar13 + 0x290) = 1;
+  *(undefined2 *)(iVar13 + 700) = 0x1500;
+  *(undefined1 *)(iVar13 + 0x2be) = 0x11;
+  *(undefined4 *)(iVar13 + 0x1c4) = 0;
+  *(undefined4 *)(iVar13 + 0x1cc) = 1;
+  *(undefined4 *)(iVar13 + 500) = 0x1f;
+  *(undefined4 *)(iVar13 + 0x1f8) = 4000;
+  *(int *)(iVar13 + 0x27c) = DAT_0005b3ec + 0x5b1dc;
+  *(undefined4 *)(iVar13 + 0x284) = 0;
+  *(undefined4 *)(iVar13 + 0x288) = 0x32;
+  *(undefined4 *)(iVar13 + 0x28c) = 0x640;
+  *(undefined8 *)(iVar13 + 0x298) = uVar6;
+  *(undefined8 *)(iVar13 + 0x2a0) = uVar7;
+  *(undefined4 *)(iVar13 + 0x2a8) = 500000000;
+  *(undefined4 *)(iVar13 + 0x2ac) = 0;
+  *(undefined4 *)(iVar13 + 0x2b0) = 0x4093f7cf;
+  *(undefined4 *)(iVar13 + 0x2b4) = 0x405df3b6;
+  *(undefined4 *)(iVar13 + 0x2b8) = 0x3ff;
+  *(undefined4 *)(iVar13 + 0x2c0) = 0;
+  *(undefined4 *)(iVar13 + 0x2c4) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x4);
+  *(undefined4 *)(iVar13 + 0x2c8) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0x8);
+  *(undefined4 *)(iVar13 + 0x2cc) = *(undefined4 *)((undefined1  [16])0x0 + (undefined1  [16])0xc);
+  *(undefined4 *)(iVar13 + 0x2d0) = 0x280;
+  uVar15 = 0x10e;
+  *(undefined4 *)(iVar13 + 0x2e0) = 1;
+  *(undefined4 *)(iVar13 + 0x2d8) = 1;
+  *(undefined4 *)(iVar13 + 0x2dc) = 2;
+  if (*(char *)(iVar13 + 0x195) == '\x01') {
+    uVar15 = 0x5a;
+  }
+  *(undefined4 *)(iVar13 + 0x2d4) = uVar15;
+  iVar12 = DAT_0005b3f0;
+  *(undefined4 *)(iVar13 + 0x2e8) = 1;
+  *(int *)(iVar13 + 0x2e4) = iVar12 + 0x5b23c;
+  *(int *)(iVar13 + 0x2ec) = DAT_0005b3f4 + 0x5b244;
+  *(int *)(iVar13 + 0x2f0) = DAT_0005b3f8 + 0x5b24c;
+  *(ulonglong *)(iVar13 + 0x2f4) =
+       uVar5 & 0xffff0000ffff0000 | (ulonglong)(iVar14 + 0x5afa0) & 0xffff;
+  *(ulonglong *)(iVar13 + 0x2fc) = CONCAT44(iVar17,iVar17);
+  *(int *)(iVar13 + 0x304) = DAT_0005b3fc + 0x5b25c;
+  *(undefined4 *)(iVar13 + 0x334) = 2;
+  *(undefined8 *)(iVar13 + 0x308) = uVar1;
+  *(undefined8 *)(iVar13 + 0x310) = uVar2;
+  *(undefined4 *)(iVar13 + 0x318) = 0x40;
+  *(undefined4 *)(iVar13 + 0x31c) = 0x40;
+  *(undefined4 *)(iVar13 + 0x338) = 1;
+  *(int *)(iVar13 + 800) = DAT_0005b400 + 0x5b27a;
+  *(undefined4 *)(iVar13 + 0x33c) = 0x80;
+  *(int *)(iVar13 + 0x340) = DAT_0005b404 + 0x5b288;
+  *(undefined4 *)(iVar13 + 0x344) = 3;
+  *(int *)(iVar13 + 0x348) = DAT_0005b408 + 0x5b290;
+  *(undefined4 *)(iVar13 + 0x34c) = 0;
+  *(undefined4 *)(iVar13 + 900) = 0;
+  return;
+}
+
+

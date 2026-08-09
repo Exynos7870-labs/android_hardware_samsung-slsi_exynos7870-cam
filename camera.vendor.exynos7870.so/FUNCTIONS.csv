@@ -1,0 +1,235 @@
+name,address,signature,file
+__on_dlclose,00014000,"undefined processEntry __on_dlclose(void)",func___on_dlclose_00014000.c
+__emutls_unregister_key,0001400c,"undefined __emutls_unregister_key(void)",func___emutls_unregister_key_0001400c.c
+__on_dlclose_late,0001400e,"undefined __on_dlclose_late(void)",func___on_dlclose_late_0001400e.c
+__cxx_global_array_dtor,00014014,"undefined __cxx_global_array_dtor(void)",func___cxx_global_array_dtor_00014014.c
+__cxx_global_array_dtor.2,00014030,"undefined __cxx_global_array_dtor.2(void)",func___cxx_global_array_dtor.2_00014030.c
+__cxx_global_array_dtor.4,0001404c,"undefined __cxx_global_array_dtor.4(void)",func___cxx_global_array_dtor.4_0001404c.c
+__cxx_global_array_dtor.6,00014068,"undefined __cxx_global_array_dtor.6(void)",func___cxx_global_array_dtor.6_00014068.c
+__cxx_global_array_dtor.8,00014084,"undefined __cxx_global_array_dtor.8(void)",func___cxx_global_array_dtor.8_00014084.c
+_GLOBAL__sub_I_ExynosCamera3Interface.cpp,000140a0,"undefined _GLOBAL__sub_I_ExynosCamera3Interface.cpp(void)",func__GLOBAL__sub_I_ExynosCamera3Interface.cpp_000140a0.c
+HAL_getNumberOfCameras,00014198,"undefined __stdcall HAL_getNumberOfCameras(void)",func_HAL_getNumberOfCameras_00014198.c
+HAL_getCameraInfo,0001419c,"undefined __stdcall HAL_getCameraInfo(int param_1, camera_info * param_2)",func_HAL_getCameraInfo_0001419c.c
+HAL_set_callbacks,000142f0,"undefined __stdcall HAL_set_callbacks(camera_module_callbacks * param_1)",func_HAL_set_callbacks_000142f0.c
+HAL_get_vendor_tag_ops,000143e8,"undefined __stdcall HAL_get_vendor_tag_ops(vendor_tag_ops * param_1)",func_HAL_get_vendor_tag_ops_000143e8.c
+HAL_open_legacy,00014438,"undefined __stdcall HAL_open_legacy(hw_module_t * param_1, char * param_2, uint param_3, hw_device_t * * param_4)",func_HAL_open_legacy_00014438.c
+HAL_set_torch_mode,00014a8c,"undefined __stdcall HAL_set_torch_mode(char * param_1, bool param_2)",func_HAL_set_torch_mode_00014a8c.c
+HAL_init,00014a94,"undefined __stdcall HAL_init(void)",func_HAL_init_00014a94.c
+HAL_set_torch_mode_strength,00014be0,"undefined __stdcall HAL_set_torch_mode_strength(char * param_1, bool param_2, int param_3)",func_HAL_set_torch_mode_strength_00014be0.c
+control_torch_flash,00014be4,"undefined __stdcall control_torch_flash(CAMERA_TORCH_FLASH param_1, bool param_2, int param_3)",func_control_torch_flash_00014be4.c
+snprintf,00014da8,"undefined __stdcall snprintf(char * param_1, uint param_2, char * param_3, ...)",func_snprintf_00014da8.c
+init_func,00014de0,"undefined __stdcall init_func(void * param_1)",func_init_func_00014de0.c
+~ExynosCameraAutoTimer,00014f58,"undefined __thiscall ~ExynosCameraAutoTimer(ExynosCameraAutoTimer * this)",func__ExynosCameraAutoTimer_00014f58.c
+HAL_camera_device_get_parameters,00014fe8,"undefined __stdcall HAL_camera_device_get_parameters(camera_device * param_1)",func_HAL_camera_device_get_parameters_00014fe8.c
+HAL3_camera_device_open,00015100,"undefined __stdcall HAL3_camera_device_open(hw_module_t * param_1, char * param_2, hw_device_t * * param_3)",func_HAL3_camera_device_open_00015100.c
+check_camera_state,000154f4,"undefined __stdcall check_camera_state(CAMERA_STATE param_1, int param_2)",func_check_camera_state_000154f4.c
+HAL3_camera_device_close,000156e4,"undefined __stdcall HAL3_camera_device_close(hw_device_t * param_1)",func_HAL3_camera_device_close_000156e4.c
+HAL3_camera_device_initialize,00015930,"undefined __stdcall HAL3_camera_device_initialize(camera3_device * param_1, camera3_callback_ops * param_2)",func_HAL3_camera_device_initialize_00015930.c
+HAL3_camera_device_configure_streams,00015abc,"undefined __stdcall HAL3_camera_device_configure_streams(camera3_device * param_1, camera3_stream_configuration * param_2)",func_HAL3_camera_device_configure_streams_00015abc.c
+HAL3_camera_device_construct_default_request_settings,00015c2c,"undefined __stdcall HAL3_camera_device_construct_default_request_settings(camera3_device * param_1, int param_2)",func_HAL3_camera_device_construct_default_request_settings_00015c2c.c
+HAL3_camera_device_process_capture_request,00015da4,"undefined __stdcall HAL3_camera_device_process_capture_request(camera3_device * param_1, camera3_capture_request * param_2)",func_HAL3_camera_device_process_capture_request_00015da4.c
+HAL3_camera_device_get_metadata_vendor_tag_ops,00015e08,"undefined __stdcall HAL3_camera_device_get_metadata_vendor_tag_ops(camera3_device * param_1, vendor_tag_query_ops * param_2)",func_HAL3_camera_device_get_metadata_vendor_tag_ops_00015e08.c
+HAL3_camera_device_dump,00015f6c,"undefined __stdcall HAL3_camera_device_dump(camera3_device * param_1, int param_2)",func_HAL3_camera_device_dump_00015f6c.c
+HAL3_camera_device_flush,000160d0,"undefined __stdcall HAL3_camera_device_flush(camera3_device * param_1)",func_HAL3_camera_device_flush_000160d0.c
+HAL_camera_device_close,0001623c,"undefined __stdcall HAL_camera_device_close(hw_device_t * param_1)",func_HAL_camera_device_close_0001623c.c
+HAL_camera_device_set_preview_window,00016488,"undefined __stdcall HAL_camera_device_set_preview_window(camera_device * param_1, preview_stream_ops * param_2)",func_HAL_camera_device_set_preview_window_00016488.c
+HAL_camera_device_set_callbacks,000165c4,"undefined __stdcall HAL_camera_device_set_callbacks(camera_device * param_1, _func_void_int_int_int_void_ptr * param_2, _func_void_int_camera_memory_ptr_uint_camera_frame_metadata_ptr_void_ptr * param_3, _func_void_longlong_int_camera_memory_ptr_uint_void_ptr * param_4, _func_camera_memory_ptr_int_uint_uint_void_ptr * param_5, void * param_6)",func_HAL_camera_device_set_callbacks_000165c4.c
+HAL_camera_device_enable_msg_type,000166b4,"undefined __stdcall HAL_camera_device_enable_msg_type(camera_device * param_1, int param_2)",func_HAL_camera_device_enable_msg_type_000166b4.c
+HAL_camera_device_disable_msg_type,000166ba,"undefined __stdcall HAL_camera_device_disable_msg_type(camera_device * param_1, int param_2)",func_HAL_camera_device_disable_msg_type_000166ba.c
+HAL_camera_device_msg_type_enabled,000166c0,"undefined __stdcall HAL_camera_device_msg_type_enabled(camera_device * param_1, int param_2)",func_HAL_camera_device_msg_type_enabled_000166c0.c
+HAL_camera_device_start_preview,000166cc,"undefined __stdcall HAL_camera_device_start_preview(camera_device * param_1)",func_HAL_camera_device_start_preview_000166cc.c
+HAL_camera_device_stop_preview,00016894,"undefined __stdcall HAL_camera_device_stop_preview(camera_device * param_1)",func_HAL_camera_device_stop_preview_00016894.c
+HAL_camera_device_preview_enabled,00016b2c,"undefined __stdcall HAL_camera_device_preview_enabled(camera_device * param_1)",func_HAL_camera_device_preview_enabled_00016b2c.c
+HAL_camera_device_store_meta_data_in_buffers,00016c04,"undefined __stdcall HAL_camera_device_store_meta_data_in_buffers(camera_device * param_1, int param_2)",func_HAL_camera_device_store_meta_data_in_buffers_00016c04.c
+HAL_camera_device_start_recording,00016cf0,"undefined __stdcall HAL_camera_device_start_recording(camera_device * param_1)",func_HAL_camera_device_start_recording_00016cf0.c
+HAL_camera_device_stop_recording,00016efc,"undefined __stdcall HAL_camera_device_stop_recording(camera_device * param_1)",func_HAL_camera_device_stop_recording_00016efc.c
+HAL_camera_device_recording_enabled,000170c4,"undefined __stdcall HAL_camera_device_recording_enabled(camera_device * param_1)",func_HAL_camera_device_recording_enabled_000170c4.c
+HAL_camera_device_release_recording_frame,0001719c,"undefined __stdcall HAL_camera_device_release_recording_frame(camera_device * param_1, void * param_2)",func_HAL_camera_device_release_recording_frame_0001719c.c
+HAL_camera_device_auto_focus,000171a4,"undefined __stdcall HAL_camera_device_auto_focus(camera_device * param_1)",func_HAL_camera_device_auto_focus_000171a4.c
+HAL_camera_device_cancel_auto_focus,0001727c,"undefined __stdcall HAL_camera_device_cancel_auto_focus(camera_device * param_1)",func_HAL_camera_device_cancel_auto_focus_0001727c.c
+HAL_camera_device_take_picture,00017354,"undefined __stdcall HAL_camera_device_take_picture(camera_device * param_1)",func_HAL_camera_device_take_picture_00017354.c
+HAL_camera_device_cancel_picture,0001742c,"undefined __stdcall HAL_camera_device_cancel_picture(camera_device * param_1)",func_HAL_camera_device_cancel_picture_0001742c.c
+HAL_camera_device_set_parameters,00017504,"undefined __stdcall HAL_camera_device_set_parameters(camera_device * param_1, char * param_2)",func_HAL_camera_device_set_parameters_00017504.c
+HAL_camera_device_put_parameters,0001760c,"undefined __stdcall HAL_camera_device_put_parameters(camera_device * param_1, char * param_2)",func_HAL_camera_device_put_parameters_0001760c.c
+HAL_camera_device_send_command,000176e0,"undefined __stdcall HAL_camera_device_send_command(camera_device * param_1, int param_2, int param_3, int param_4)",func_HAL_camera_device_send_command_000176e0.c
+HAL_camera_device_release,000177cc,"undefined __stdcall HAL_camera_device_release(camera_device * param_1)",func_HAL_camera_device_release_000177cc.c
+CameraParameters,0001795c,"undefined __thiscall CameraParameters(CameraParameters * this, String8 * param_1)",func_CameraParameters_0001795c.c
+~SortedVector,000179c0,"undefined __thiscall ~SortedVector(SortedVector<android::key_value_pair_t<android::String8,android::String8>> * this)",func__SortedVector_000179c0.c
+~SortedVector,000179e4,"undefined __thiscall ~SortedVector(SortedVector<android::key_value_pair_t<android::String8,android::String8>> * this)",func__SortedVector_000179e4.c
+do_construct,00017a0c,"undefined __thiscall do_construct(SortedVector<android::key_value_pair_t<android::String8,android::String8>> * this, void * param_1, uint param_2)",func_do_construct_00017a0c.c
+do_destroy,00017a28,"undefined __thiscall do_destroy(SortedVector<android::key_value_pair_t<android::String8,android::String8>> * this, void * param_1, uint param_2)",func_do_destroy_00017a28.c
+do_copy,00017a44,"undefined __thiscall do_copy(SortedVector<android::key_value_pair_t<android::String8,android::String8>> * this, void * param_1, void * param_2, uint param_3)",func_do_copy_00017a44.c
+do_splat,00017a68,"undefined __thiscall do_splat(SortedVector<android::key_value_pair_t<android::String8,android::String8>> * this, void * param_1, void * param_2, uint param_3)",func_do_splat_00017a68.c
+do_move_forward,00017a90,"undefined __thiscall do_move_forward(SortedVector<android::key_value_pair_t<android::String8,android::String8>> * this, void * param_1, void * param_2, uint param_3)",func_do_move_forward_00017a90.c
+do_move_backward,00017aa0,"undefined __thiscall do_move_backward(SortedVector<android::key_value_pair_t<android::String8,android::String8>> * this, void * param_1, void * param_2, uint param_3)",func_do_move_backward_00017aa0.c
+do_compare,00017ab0,"undefined __thiscall do_compare(SortedVector<android::key_value_pair_t<android::String8,android::String8>> * this, void * param_1, void * param_2)",func_do_compare_00017ab0.c
+~ExynosCameraAutoTimer,00017ad0,"undefined __thiscall ~ExynosCameraAutoTimer(ExynosCameraAutoTimer * this)",func__ExynosCameraAutoTimer_00017ad0.c
+set_torch_mode_common_internal,00017b64,"undefined __stdcall set_torch_mode_common_internal(char * param_1, bool param_2, int param_3)",func_set_torch_mode_common_internal_00017b64.c
+__aeabi_unwind_cpp_pr0,00017e20,"undefined __aeabi_unwind_cpp_pr0(void)",func___aeabi_unwind_cpp_pr0_00017e20.c
+unw_step,00017e78,"undefined unw_step(void)",func_unw_step_00017e78.c
+unw_get_proc_info,00017e7e,"undefined unw_get_proc_info(void)",func_unw_get_proc_info_00017e7e.c
+__aeabi_memmove4,00017e9c,"void * __aeabi_memmove4(void * __dest, void * __src, size_t __n)",func___aeabi_memmove4_00017e9c.c
+__aeabi_memset4,00017ea0,"undefined __aeabi_memset4(void)",func___aeabi_memset4_00017ea0.c
+__aeabi_memclr4,00017eb0,"undefined __aeabi_memclr4(void)",func___aeabi_memclr4_00017eb0.c
+__ThumbV7PILongThunk___cxa_finalize,00017ebc,"undefined __ThumbV7PILongThunk___cxa_finalize(void)",func___ThumbV7PILongThunk___cxa_finalize_00017ebc.c
+__ThumbV7PILongThunk___cxa_atexit,00017ec8,"undefined __ThumbV7PILongThunk___cxa_atexit(void)",func___ThumbV7PILongThunk___cxa_atexit_00017ec8.c
+__ThumbV7PILongThunk__ZN7android12ExynosCamera13enableMsgTypeEi,00017ed4,"undefined __ThumbV7PILongThunk__ZN7android12ExynosCamera13enableMsgTypeEi(int param_1)",func___ThumbV7PILongThunk__ZN7android12ExynosCamera13enableMsgTypeEi_00017ed4.c
+__ThumbV7PILongThunk__ZN7android12ExynosCamera14disableMsgTypeEi,00017ee0,"undefined __ThumbV7PILongThunk__ZN7android12ExynosCamera14disableMsgTypeEi(int param_1)",func___ThumbV7PILongThunk__ZN7android12ExynosCamera14disableMsgTypeEi_00017ee0.c
+__ThumbV7PILongThunk__ZN7android12ExynosCamera21releaseRecordingFrameEPKv,00017eec,"undefined __ThumbV7PILongThunk__ZN7android12ExynosCamera21releaseRecordingFrameEPKv(void * param_1)",func___ThumbV7PILongThunk__ZN7android12ExynosCamera21releaseRecordingFrameEPKv_00017eec.c
+__ThumbV7PILongThunk__ZN7android16SortedVectorImplD2Ev,00017ef8,"undefined __thiscall __ThumbV7PILongThunk__ZN7android16SortedVectorImplD2Ev(SortedVectorImpl * this)",func___ThumbV7PILongThunk__ZN7android16SortedVectorImplD2Ev_00017ef8.c
+__ThumbV7PILongThunk__ZdlPv,00017f04,"void __ThumbV7PILongThunk__ZdlPv(void * param_1)",func___ThumbV7PILongThunk__ZdlPv_00017f04.c
+__cxa_finalize,00017f30,"undefined __cxa_finalize(void)",func___cxa_finalize_00017f30.c
+pthread_mutex_destroy,00017f40,"int pthread_mutex_destroy(pthread_mutex_t * __mutex)",func_pthread_mutex_destroy_00017f40.c
+pthread_mutex_init,00017f50,"int pthread_mutex_init(pthread_mutex_t * __mutex, pthread_mutexattr_t * __mutexattr)",func_pthread_mutex_init_00017f50.c
+__cxa_atexit,00017f60,"undefined __cxa_atexit(void)",func___cxa_atexit_00017f60.c
+__android_log_print,00017f70,"undefined __android_log_print(void)",func___android_log_print_00017f70.c
+constructStaticInfo,00017f80,"undefined constructStaticInfo(int param_1, camera_metadata * * param_2)",func_constructStaticInfo_00017f80.c
+gettimeofday,00017f90,"int gettimeofday(timeval * __tv, __timezone_ptr_t __tz)",func_gettimeofday_00017f90.c
+__stack_chk_fail,00017fa0,"noreturn undefined __stack_chk_fail(void)",func___stack_chk_fail_00017fa0.c
+atoi,00017fb0,"int atoi(char * __nptr)",func_atoi_00017fb0.c
+CameraMetadata,00017fc0,"undefined __thiscall CameraMetadata(CameraMetadata * this)",func_CameraMetadata_00017fc0.c
+__aeabi_memclr4,00017fd0,"undefined __aeabi_memclr4(void)",func___aeabi_memclr4_00017fd0.c
+pthread_join,00017fe0,"int pthread_join(pthread_t __th, void * * __thread_return)",func_pthread_join_00017fe0.c
+malloc,00017ff0,"void * malloc(size_t __size)",func_malloc_00017ff0.c
+pthread_mutex_lock,00018000,"int pthread_mutex_lock(pthread_mutex_t * __mutex)",func_pthread_mutex_lock_00018000.c
+operator.new,00018010,"void * operator.new(uint param_1)",func_operator.new_00018010.c
+ExynosCamera,00018020,"undefined __thiscall ExynosCamera(ExynosCamera * this, int param_1, camera_device * param_2)",func_ExynosCamera_00018020.c
+pthread_mutex_unlock,00018030,"int pthread_mutex_unlock(pthread_mutex_t * __mutex)",func_pthread_mutex_unlock_00018030.c
+operator=,00018040,"undefined __thiscall operator=(CameraMetadata * this, camera_metadata * param_1)",func_operator__00018040.c
+find,00018050,"undefined find(uint param_1)",func_find_00018050.c
+fopen,00018060,"FILE * fopen(char * __filename, char * __modes)",func_fopen_00018060.c
+__fwrite_chk,00018070,"undefined __fwrite_chk(void)",func___fwrite_chk_00018070.c
+fflush,00018080,"int fflush(FILE * __stream)",func_fflush_00018080.c
+fclose,00018090,"int fclose(FILE * __stream)",func_fclose_00018090.c
+~CameraMetadata,000180a0,"undefined __thiscall ~CameraMetadata(CameraMetadata * this)",func__CameraMetadata_000180a0.c
+pthread_create,000180b0,"int pthread_create(pthread_t * __newthread, pthread_attr_t * __attr, __start_routine * __start_routine, void * __arg)",func_pthread_create_000180b0.c
+__vsnprintf_chk,000180c0,"undefined __vsnprintf_chk(void)",func___vsnprintf_chk_000180c0.c
+__fgets_chk,000180d0,"undefined __fgets_chk(void)",func___fgets_chk_000180d0.c
+String8,000180e0,"undefined __thiscall String8(String8 * this)",func_String8_000180e0.c
+getParameters,000180f0,"undefined getParameters(void)",func_getParameters_000180f0.c
+flatten,00018100,"undefined flatten(void)",func_flatten_00018100.c
+setTo,00018110,"undefined setTo(String8 * param_1)",func_setTo_00018110.c
+~String8,00018120,"undefined __thiscall ~String8(String8 * this)",func__String8_00018120.c
+strdup,00018130,"char * strdup(char * __s)",func_strdup_00018130.c
+~CameraParameters,00018140,"undefined __thiscall ~CameraParameters(CameraParameters * this)",func__CameraParameters_00018140.c
+ExynosCamera3,00018150,"undefined __thiscall ExynosCamera3(ExynosCamera3 * this, int param_1, camera_metadata * * param_2)",func_ExynosCamera3_00018150.c
+getCameraId,00018160,"undefined getCameraId(void)",func_getCameraId_00018160.c
+releaseDevice,00018170,"undefined releaseDevice(void)",func_releaseDevice_00018170.c
+free,00018180,"void free(void * __ptr)",func_free_00018180.c
+initilizeDevice,00018190,"undefined initilizeDevice(camera3_callback_ops * param_1)",func_initilizeDevice_00018190.c
+configureStreams,000181a0,"undefined configureStreams(camera3_stream_configuration * param_1)",func_configureStreams_000181a0.c
+construct_default_request_settings,000181b0,"undefined construct_default_request_settings(camera_metadata * * param_1, int param_2)",func_construct_default_request_settings_000181b0.c
+processCaptureRequest,000181c0,"undefined processCaptureRequest(camera3_capture_request * param_1)",func_processCaptureRequest_000181c0.c
+flush,000181d0,"undefined flush(void)",func_flush_000181d0.c
+getCameraId,000181e0,"undefined getCameraId(void)",func_getCameraId_000181e0.c
+setPreviewWindow,000181f0,"undefined setPreviewWindow(preview_stream_ops * param_1)",func_setPreviewWindow_000181f0.c
+setCallbacks,00018200,"undefined setCallbacks(_func_void_int_int_int_void_ptr * param_1, _func_void_int_camera_memory_ptr_uint_camera_frame_metadata_ptr_void_ptr * param_2, _func_void_longlong_int_camera_memory_ptr_uint_void_ptr * param_3, _func_camera_memory_ptr_int_uint_uint_void_ptr * param_4, void * param_5)",func_setCallbacks_00018200.c
+enableMsgType,00018210,"undefined enableMsgType(int param_1)",func_enableMsgType_00018210.c
+disableMsgType,00018220,"undefined disableMsgType(int param_1)",func_disableMsgType_00018220.c
+msgTypeEnabled,00018230,"undefined msgTypeEnabled(int param_1)",func_msgTypeEnabled_00018230.c
+startPreview,00018240,"undefined startPreview(void)",func_startPreview_00018240.c
+usleep,00018250,"int usleep(__useconds_t __useconds)",func_usleep_00018250.c
+stopPreview,00018260,"undefined stopPreview(void)",func_stopPreview_00018260.c
+previewEnabled,00018270,"undefined previewEnabled(void)",func_previewEnabled_00018270.c
+storeMetaDataInBuffers,00018280,"undefined storeMetaDataInBuffers(bool param_1)",func_storeMetaDataInBuffers_00018280.c
+startRecording,00018290,"undefined startRecording(void)",func_startRecording_00018290.c
+stopRecording,000182a0,"undefined stopRecording(void)",func_stopRecording_000182a0.c
+recordingEnabled,000182b0,"undefined recordingEnabled(void)",func_recordingEnabled_000182b0.c
+releaseRecordingFrame,000182c0,"undefined releaseRecordingFrame(void * param_1)",func_releaseRecordingFrame_000182c0.c
+autoFocus,000182d0,"undefined autoFocus(void)",func_autoFocus_000182d0.c
+cancelAutoFocus,000182e0,"undefined cancelAutoFocus(void)",func_cancelAutoFocus_000182e0.c
+takePicture,000182f0,"undefined takePicture(void)",func_takePicture_000182f0.c
+cancelPicture,00018300,"undefined cancelPicture(void)",func_cancelPicture_00018300.c
+String8,00018310,"undefined __thiscall String8(String8 * this, char * param_1)",func_String8_00018310.c
+setParameters,00018320,"undefined setParameters(CameraParameters * param_1)",func_setParameters_00018320.c
+sendCommand,00018330,"undefined sendCommand(int param_1, int param_2, int param_3)",func_sendCommand_00018330.c
+release,00018340,"undefined release(void)",func_release_00018340.c
+SortedVectorImpl,00018350,"undefined __thiscall SortedVectorImpl(SortedVectorImpl * this, uint param_1, uint param_2)",func_SortedVectorImpl_00018350.c
+String8,00018360,"undefined __thiscall String8(String8 * this, String8 * param_1)",func_String8_00018360.c
+unflatten,00018370,"undefined unflatten(String8 * param_1)",func_unflatten_00018370.c
+finish_vector,00018380,"undefined finish_vector(void)",func_finish_vector_00018380.c
+~SortedVectorImpl,00018390,"undefined __thiscall ~SortedVectorImpl(SortedVectorImpl * this)",func__SortedVectorImpl_00018390.c
+operator.delete,000183a0,"void operator.delete(void * param_1)",func_operator.delete_000183a0.c
+__aeabi_memmove4,000183b0,"void * __aeabi_memmove4(void * __dest, void * __src, size_t __n)",func___aeabi_memmove4_000183b0.c
+strcmp,000183c0,"int strcmp(char * __s1, char * __s2)",func_strcmp_000183c0.c
+control_torch_flash,000183d0,"undefined __stdcall control_torch_flash(CAMERA_TORCH_FLASH param_1, bool param_2, int param_3)",func_control_torch_flash_000183d0.c
+memmove,000183e0,"void * memmove(void * __dest, void * __src, size_t __n)",func_memmove_000183e0.c
+__cxa_atexit,00022000,"undefined __cxa_atexit(void)",func___cxa_atexit_00022000.c
+__cxa_finalize,00022004,"undefined __cxa_finalize(void)",func___cxa_finalize_00022004.c
+finish_vector,00022008,"undefined finish_vector(void)",func_finish_vector_00022008.c
+sendCommand,0002200c,"undefined sendCommand(int param_1, int param_2, int param_3)",func_sendCommand_0002200c.c
+stopPreview,00022010,"undefined stopPreview(void)",func_stopPreview_00022010.c
+takePicture,00022014,"undefined takePicture(void)",func_takePicture_00022014.c
+setCallbacks,00022018,"undefined setCallbacks(_func_void_int_int_int_void_ptr * param_1, _func_void_int_camera_memory_ptr_uint_camera_frame_metadata_ptr_void_ptr * param_2, _func_void_longlong_int_camera_memory_ptr_uint_void_ptr * param_3, _func_camera_memory_ptr_int_uint_uint_void_ptr * param_4, void * param_5)",func_setCallbacks_00022018.c
+startPreview,0002201c,"undefined startPreview(void)",func_startPreview_0002201c.c
+cancelPicture,00022020,"undefined cancelPicture(void)",func_cancelPicture_00022020.c
+enableMsgType,00022024,"undefined enableMsgType(int param_1)",func_enableMsgType_00022024.c
+setParameters,00022028,"undefined setParameters(CameraParameters * param_1)",func_setParameters_00022028.c
+stopRecording,0002202c,"undefined stopRecording(void)",func_stopRecording_0002202c.c
+disableMsgType,00022030,"undefined disableMsgType(int param_1)",func_disableMsgType_00022030.c
+msgTypeEnabled,00022034,"undefined msgTypeEnabled(int param_1)",func_msgTypeEnabled_00022034.c
+previewEnabled,00022038,"undefined previewEnabled(void)",func_previewEnabled_00022038.c
+startRecording,0002203c,"undefined startRecording(void)",func_startRecording_0002203c.c
+cancelAutoFocus,00022040,"undefined cancelAutoFocus(void)",func_cancelAutoFocus_00022040.c
+recordingEnabled,00022044,"undefined recordingEnabled(void)",func_recordingEnabled_00022044.c
+setPreviewWindow,00022048,"undefined setPreviewWindow(preview_stream_ops * param_1)",func_setPreviewWindow_00022048.c
+releaseRecordingFrame,0002204c,"undefined releaseRecordingFrame(void * param_1)",func_releaseRecordingFrame_0002204c.c
+storeMetaDataInBuffers,00022050,"undefined storeMetaDataInBuffers(bool param_1)",func_storeMetaDataInBuffers_00022050.c
+release,00022054,"undefined release(void)",func_release_00022054.c
+autoFocus,00022058,"undefined autoFocus(void)",func_autoFocus_00022058.c
+ExynosCamera,0002205c,"undefined __thiscall ExynosCamera(ExynosCamera * this, int param_1, camera_device * param_2)",func_ExynosCamera_0002205c.c
+releaseDevice,00022060,"undefined releaseDevice(void)",func_releaseDevice_00022060.c
+initilizeDevice,00022064,"undefined initilizeDevice(camera3_callback_ops * param_1)",func_initilizeDevice_00022064.c
+configureStreams,00022068,"undefined configureStreams(camera3_stream_configuration * param_1)",func_configureStreams_00022068.c
+processCaptureRequest,0002206c,"undefined processCaptureRequest(camera3_capture_request * param_1)",func_processCaptureRequest_0002206c.c
+construct_default_request_settings,00022070,"undefined construct_default_request_settings(camera_metadata * * param_1, int param_2)",func_construct_default_request_settings_00022070.c
+flush,00022074,"undefined flush(void)",func_flush_00022074.c
+ExynosCamera3,00022078,"undefined __thiscall ExynosCamera3(ExynosCamera3 * this, int param_1, camera_metadata * * param_2)",func_ExynosCamera3_00022078.c
+find,0002207c,"undefined find(uint param_1)",func_find_0002207c.c
+CameraMetadata,00022080,"undefined __thiscall CameraMetadata(CameraMetadata * this)",func_CameraMetadata_00022080.c
+~CameraMetadata,00022084,"undefined __thiscall ~CameraMetadata(CameraMetadata * this)",func__CameraMetadata_00022084.c
+operator=,00022088,"undefined __thiscall operator=(CameraMetadata * this, camera_metadata * param_1)",func_operator__00022088.c
+unflatten,0002208c,"undefined unflatten(String8 * param_1)",func_unflatten_0002208c.c
+~CameraParameters,00022090,"undefined __thiscall ~CameraParameters(CameraParameters * this)",func__CameraParameters_00022090.c
+SortedVectorImpl,00022094,"undefined __thiscall SortedVectorImpl(SortedVectorImpl * this, uint param_1, uint param_2)",func_SortedVectorImpl_00022094.c
+~SortedVectorImpl,00022098,"undefined __thiscall ~SortedVectorImpl(SortedVectorImpl * this)",func__SortedVectorImpl_00022098.c
+get_ext_all_tags,0002209c,"undefined get_ext_all_tags(vendor_tag_ops * param_1, uint * param_2)",func_get_ext_all_tags_0002209c.c
+get_ext_tag_name,000220a0,"undefined get_ext_tag_name(vendor_tag_ops * param_1, uint param_2)",func_get_ext_tag_name_000220a0.c
+get_ext_tag_type,000220a4,"undefined get_ext_tag_type(vendor_tag_ops * param_1, uint param_2)",func_get_ext_tag_type_000220a4.c
+get_ext_tag_count,000220a8,"undefined get_ext_tag_count(vendor_tag_ops * param_1)",func_get_ext_tag_count_000220a8.c
+get_ext_section_name,000220ac,"undefined get_ext_section_name(vendor_tag_ops * param_1, uint param_2)",func_get_ext_section_name_000220ac.c
+constructStaticInfo,000220b4,"undefined constructStaticInfo(int param_1, camera_metadata * * param_2)",func_constructStaticInfo_000220b4.c
+setTo,000220b8,"undefined setTo(String8 * param_1)",func_setTo_000220b8.c
+String8,000220bc,"undefined __thiscall String8(String8 * this, char * param_1)",func_String8_000220bc.c
+String8,000220c0,"undefined __thiscall String8(String8 * this, String8 * param_1)",func_String8_000220c0.c
+String8,000220c4,"undefined __thiscall String8(String8 * this)",func_String8_000220c4.c
+~String8,000220c8,"undefined __thiscall ~String8(String8 * this)",func__String8_000220c8.c
+getCameraId,000220cc,"undefined getCameraId(void)",func_getCameraId_000220cc.c
+getParameters,000220d0,"undefined getParameters(void)",func_getParameters_000220d0.c
+getCameraId,000220d4,"undefined getCameraId(void)",func_getCameraId_000220d4.c
+flatten,000220d8,"undefined flatten(void)",func_flatten_000220d8.c
+operator.delete,000220dc,"void operator.delete(void * param_1)",func_operator.delete_000220dc.c
+operator.new,000220e0,"void * operator.new(uint param_1)",func_operator.new_000220e0.c
+__android_log_print,000220e4,"undefined __android_log_print(void)",func___android_log_print_000220e4.c
+__fgets_chk,000220e8,"undefined __fgets_chk(void)",func___fgets_chk_000220e8.c
+__fwrite_chk,000220ec,"undefined __fwrite_chk(void)",func___fwrite_chk_000220ec.c
+__stack_chk_fail,000220f0,"noreturn undefined __stack_chk_fail(void)",func___stack_chk_fail_000220f0.c
+__vsnprintf_chk,000220f8,"undefined __vsnprintf_chk(void)",func___vsnprintf_chk_000220f8.c
+atoi,000220fc,"int atoi(char * __nptr)",func_atoi_000220fc.c
+fclose,00022100,"int fclose(FILE * __stream)",func_fclose_00022100.c
+fflush,00022104,"int fflush(FILE * __stream)",func_fflush_00022104.c
+fopen,00022108,"FILE * fopen(char * __filename, char * __modes)",func_fopen_00022108.c
+free,0002210c,"void free(void * __ptr)",func_free_0002210c.c
+gettimeofday,00022110,"int gettimeofday(timeval * __tv, __timezone_ptr_t __tz)",func_gettimeofday_00022110.c
+malloc,00022114,"void * malloc(size_t __size)",func_malloc_00022114.c
+pthread_create,00022118,"int pthread_create(pthread_t * __newthread, pthread_attr_t * __attr, __start_routine * __start_routine, void * __arg)",func_pthread_create_00022118.c
+pthread_join,0002211c,"int pthread_join(pthread_t __th, void * * __thread_return)",func_pthread_join_0002211c.c
+pthread_mutex_destroy,00022120,"int pthread_mutex_destroy(pthread_mutex_t * __mutex)",func_pthread_mutex_destroy_00022120.c
+pthread_mutex_init,00022124,"int pthread_mutex_init(pthread_mutex_t * __mutex, pthread_mutexattr_t * __mutexattr)",func_pthread_mutex_init_00022124.c
+pthread_mutex_lock,00022128,"int pthread_mutex_lock(pthread_mutex_t * __mutex)",func_pthread_mutex_lock_00022128.c
+pthread_mutex_unlock,0002212c,"int pthread_mutex_unlock(pthread_mutex_t * __mutex)",func_pthread_mutex_unlock_0002212c.c
+strcmp,00022130,"int strcmp(char * __s1, char * __s2)",func_strcmp_00022130.c
+strdup,00022134,"char * strdup(char * __s)",func_strdup_00022134.c
+usleep,00022138,"int usleep(__useconds_t __useconds)",func_usleep_00022138.c
+memmove,0002213c,"void * memmove(void * __dest, void * __src, size_t __n)",func_memmove_0002213c.c
+memset,00022140,"void * memset(void * __s, int __c, size_t __n)",func_memset_00022140.c

@@ -1,0 +1,14 @@
+/* Function: strnlen   @   0017f1cc */
+/* Signature: size_t strnlen(char * __string, size_t __maxlen) */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+size_t strnlen(char *__string,size_t __maxlen)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

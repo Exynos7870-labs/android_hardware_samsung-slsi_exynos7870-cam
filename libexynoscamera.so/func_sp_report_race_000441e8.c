@@ -1,0 +1,13 @@
+/* Function: sp_report_race   @   000441e8 */
+/* Signature: undefined sp_report_race(void) */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void android::sp_report_race(void)
+
+{
+  (*(code *)PTR_sp_report_race_000eff34)();
+  return;
+}
+
+
